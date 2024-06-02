@@ -68,7 +68,7 @@
    questão de simplicificação, expressa-se o percentual não 
    paralelizável como $NP=1-P$.
 
->  Assim, pode-se expressar o tempo $T(n)$ como:
+>  Assim, pode-se expressar o tempo $T(n)$ como o tempo não paralelizável $(T_s + T_m)$ mais o paralelizável $(\dfrac{T_p}{n})$, ou seja:
 
 4. $T(n) = T_s + T_m + \dfrac{T_p}{n} = T(1)\left[(1-P)+\dfrac{P}{n}\right]$.
 
@@ -93,11 +93,19 @@
    taxas de paralelismo, o comportamento do speedup em função do 
    número de processos paralelos.
 
-> <img src="images/speedup.png" >
-         <p>Figura 1. </p>
+***
 
-> <img src="images/speedup2.png" >
-         <p>Figura 2. </p>
+> Figura 1.
+
+ ![Figura 1.](https://github.com/lfolive/TupiXRaySimulator/assets/104803624/8af3512d-e270-4c61-988d-e4ebd36bf46a)
+
+***
+
+> Figura 2.
+
+![Figura 2.](https://github.com/lfolive/TupiXRaySimulator/assets/104803624/60f9f0e7-d2b2-4d97-bd95-60a48c030208)
+
+***
 
 >  Se $n$ processos paralelos trocam mensagens entre si, tem-se 
    que cada processador consome $(n-1)T_m$ para encaminhar suas 
@@ -112,11 +120,12 @@
 
 >  É perceptível que, com o aumento do número de processos 
    paralelos, o tempo para as trocas de mensagens aumenta 
+
    proporcionalmente. Para uma arquitetura de comunicação de 
    baixa performance, o tempo consumido na comunicação pode 
    tornar-se proibitivo e comprometer o ganho de processamento 
    com o aumento de processos paralelos, ou seja, a performance 
-   deterioriza-se.
+   deteriora-se-se.
 
 
 
