@@ -32,7 +32,7 @@ A razão entre os desempenhos é uma medida que indica a otimização do sistema
 
 > $s = \dfrac{d_n}{d_1} = \dfrac{\frac{W}{T_n}}{\frac{W}{T_1}} = \dfrac{T_1}{T_n} = n$.
 
-## O tempo de processamento
+## Tempo de processamento
 
 No dia a dia, o tempo de processamento total é o tempo de processamento serial $T_s$ mais o tempo de processamento paralelizável $T_p$ mais o tempo para processamento de mensagens $T_m$:
 
